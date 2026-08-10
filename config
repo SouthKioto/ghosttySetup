@@ -1,0 +1,15 @@
+command = /usr/bin/fish
+config-file = colors.conf
+
+font-family = "JetBrainsMono Nerd Font"
+font-size = 12
+
+window-padding-x = 10
+window-padding-y = 10
+window-decoration = true
+
+cursor-style = bar
+cursor-style-blink = true
+mouse-hide-while-typing = true
+
+background-opacity = 0.9
